@@ -1,0 +1,21 @@
+name: cfd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - ipykernel
+  - pytorch
+  - pytorch-cuda=11.8
+  - torchvision
+  - xlrd
+  - pip
+  - pip:
+    - dattri
+    - tqdm
